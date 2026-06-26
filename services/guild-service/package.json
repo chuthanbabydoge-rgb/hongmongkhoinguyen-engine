@@ -1,5 +1,5 @@
 {
-  "name": "@universe/guild-service",
+  "name": "@hongmongkhoinguyen/guild-service",
   "version": "0.1.0",
   "private": true,
   "main": "src/index.js",

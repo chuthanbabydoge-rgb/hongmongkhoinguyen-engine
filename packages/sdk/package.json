@@ -1,5 +1,5 @@
 {
-  "name": "@universe/sdk",
+  "name": "@hongmongkhoinguyen/sdk",
   "version": "0.1.0",
   "private": true,
   "main": "src/index.js",
@@ -9,7 +9,7 @@
     "build": "node ../../scripts/build-package.js ."
   },
   "dependencies": {
-    "@universe/protocol": "workspace:*",
+    "@hongmongkhoinguyen/protocol": "workspace:*",
     "node-fetch": "^2.6.11"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "name": "@universe/world-service",
+  "name": "@hongmongkhoinguyen/world-service",
   "version": "0.1.0",
   "private": true,
   "main": "src/index.js",
@@ -9,7 +9,7 @@
     "build": "node ../../scripts/build-package.js ."
   },
   "dependencies": {
-    "@universe/database": "workspace:*",
+    "@hongmongkhoinguyen/database": "workspace:*",
     "@hongmongkhoinguyen/utils": "workspace:*"
   }
 }

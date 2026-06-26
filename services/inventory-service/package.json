@@ -1,5 +1,5 @@
 {
-  "name": "@universe/inventory-service",
+  "name": "@hongmongkhoinguyen/inventory-service",
   "version": "0.1.0",
   "private": true,
   "main": "src/index.js",

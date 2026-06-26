@@ -1,5 +1,5 @@
 {
-  "name": "@universe/web-client",
+  "name": "@hongmongkhoinguyen/web-client",
   "version": "0.1.0",
   "private": true,
   "main": "src/index.js",
@@ -8,6 +8,6 @@
     "build": "node ../../scripts/build-package.js ."
   },
   "dependencies": {
-    "@universe/sdk": "workspace:*"
+    "@hongmongkhoinguyen/sdk": "workspace:*"
   }
 }
