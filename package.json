@@ -1,0 +1,32 @@
+{
+  "name": "universe",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "bootstrap": "corepack pnpm@9 install",
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "ci": "pnpm install --frozen-lockfile && pnpm lint && pnpm build && pnpm test",
+    "docker:dev": "docker-compose up --build",
+    "k8s:apply": "kubectl apply -f infrastructure/kubernetes/namespace.yaml && kubectl apply -f infrastructure/kubernetes",
+    "monitor:init": "node -e \"console.log('See infrastructure/monitoring/README.md for monitoring setup.')\"",
+    "dev:demo": "node ./scripts/dev-demo.js",
+    "update-roadmap": "node ./scripts/update-roadmap.js",
+    "load-test": "node ./scripts/load-test.js",
+    "db:status": "node ./packages/database/src/migrate.js status",
+    "db:migrate": "node ./packages/database/src/migrate.js up 0001-initial-schema.js",
+    "db:migrate:all": "node ./packages/database/src/migrate.js migrate:all",
+    "db:seed": "node ./packages/database/src/migrate.js seed demo-data.js",
+    "db:seed:all": "node ./packages/database/src/migrate.js seed:all",
+    "db:reset": "node ./packages/database/src/migrate.js reset"
+  },
+  "devDependencies": {
+    "turbo": "^1.11.0"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.11"
+  }
+}
