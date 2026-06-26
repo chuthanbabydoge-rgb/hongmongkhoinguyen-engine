@@ -1,4 +1,4 @@
-const { AUTH_LOGIN, USER_INFO, WORLD_INFO, ANALYTICS_EVENT, ANALYTICS_METRICS, resolvePath } = require('@universe/protocol');
+const { AUTH_LOGIN, USER_INFO, WORLD_INFO, ANALYTICS_EVENT, ANALYTICS_METRICS, resolvePath } = require('@hongmongkhoinguyen/protocol');
 
 let fetchImpl = globalThis.fetch;
 if (!fetchImpl) {
