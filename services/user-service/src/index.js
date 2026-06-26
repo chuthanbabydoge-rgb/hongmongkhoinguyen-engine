@@ -3,7 +3,7 @@ const { URL } = require('url');
 let buildMetrics;
 let database;
 try {
-  const utilsPackage = require('@universe/utils');
+  const utilsPackage = require('@hongmongkhoinguyen/utils');
   buildMetrics = utilsPackage.buildMetrics;
 } catch (error) {
   buildMetrics = require('../../../packages/utils/src').buildMetrics;

@@ -1,5 +1,5 @@
 const http = require('http');
-const { buildMetrics } = require('@universe/utils');
+const { buildMetrics } = require('@hongmongkhoinguyen/utils');
 const port = process.env.PORT || 4011;
 const metricsManager = buildMetrics();
 

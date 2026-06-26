@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 let buildMetrics;
 try {
-  buildMetrics = require('@universe/utils').buildMetrics;
+  buildMetrics = require('@hongmongkhoinguyen/utils').buildMetrics;
 } catch (error) {
   buildMetrics = require('../../../packages/utils/src').buildMetrics;
 }

@@ -10,6 +10,6 @@
   },
   "dependencies": {
     "@universe/database": "workspace:*",
-    "@universe/utils": "workspace:*"
+    "@hongmongkhoinguyen/utils": "workspace:*"
   }
 }
