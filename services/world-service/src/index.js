@@ -13,7 +13,7 @@ const metricsManager = buildMetrics();
 const assetPath = path.resolve(__dirname, '../../../assets/worlds/demo-world.json');
 let database;
 try {
-  database = require('@universe/database');
+  database = require('@hongmongkhoinguyen/database');
 } catch (error) {
   database = require('../../../packages/database/src');
 }

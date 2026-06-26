@@ -1,5 +1,5 @@
 const sdk = require('./src');
-const proto = require('@universe/protocol');
+const proto = require('@hongmongkhoinguyen/protocol');
 
 console.log('SDK functions:', Object.keys(sdk));
 console.log('Protocol exports:', Object.keys(proto));

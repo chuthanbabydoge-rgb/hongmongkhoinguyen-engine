@@ -1,6 +1,6 @@
-const UniverseEngine = require('@universe/universe-engine');
-const NetworkEngine = require('@universe/network-engine');
-const GameEngine = require('@universe/game-engine');
+const UniverseEngine = require('@hongmongkhoinguyen/universe-engine');
+const NetworkEngine = require('@hongmongkhoinguyen/network-engine');
+const GameEngine = require('@hongmongkhoinguyen/game-engine');
 
 const universeEngine = new UniverseEngine();
 const networkEngine = new NetworkEngine();

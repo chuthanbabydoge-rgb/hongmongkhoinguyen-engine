@@ -1,5 +1,5 @@
 {
-  "name": "@universe/engine-runner",
+  "name": "@hongmongkhoinguyen/engine-runner",
   "version": "0.1.0",
   "private": true,
   "main": "src/index.js",
@@ -8,8 +8,8 @@
     "build": "node ../../scripts/build-package.js ."
   },
   "dependencies": {
-    "@universe/game-engine": "workspace:*",
-    "@universe/network-engine": "workspace:*",
-    "@universe/universe-engine": "workspace:*"
+    "@hongmongkhoinguyen/game-engine": "workspace:*",
+    "@hongmongkhoinguyen/network-engine": "workspace:*",
+    "@hongmongkhoinguyen/universe-engine": "workspace:*"
   }
 }

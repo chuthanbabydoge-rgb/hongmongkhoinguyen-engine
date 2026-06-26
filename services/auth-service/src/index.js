@@ -2,7 +2,7 @@ const http = require('http');
 let buildMetrics;
 let database;
 try {
-  buildMetrics = require('@universe/utils').buildMetrics;
+  buildMetrics = require('@hongmongkhoinguyen/utils').buildMetrics;
 } catch (error) {
   buildMetrics = require('../../../packages/utils/src').buildMetrics;
 }

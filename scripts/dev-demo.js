@@ -221,7 +221,7 @@ const startDemo = async () => {
   process.on('SIGTERM', () => shutdown(0));
 
   services.forEach((service) => {
-    const child = runService(`@universe/${service.name}`);
+    const child = runService(`@hongmongkhoinguyen/${service.name}`);
     children.push({ service, child });
 
     child.on('exit', (code, signal) => {
@@ -237,8 +237,8 @@ const startDemo = async () => {
 
   const clientCommand = process.platform === 'win32' ? 'cmd.exe' : 'corepack';
   const clientArgs = process.platform === 'win32'
-    ? ['/c', 'corepack.cmd', 'pnpm@9', '--filter', '@universe/web-client', 'dev']
-    : ['pnpm@9', '--filter', '@universe/web-client', 'dev'];
+    ? ['/c', 'corepack.cmd', 'pnpm@9', '--filter', '@hongmongkhoinguyen/web-client', 'dev']
+    : ['pnpm@9', '--filter', '@hongmongkhoinguyen/web-client', 'dev'];
 
   const client = spawn(clientCommand, clientArgs, {
     stdio: 'inherit'

@@ -1,5 +1,5 @@
 {
-  "name": "@universe/game-engine",
+  "name": "@hongmongkhoinguyen/game-engine",
   "version": "0.1.0",
   "private": true,
   "main": "src/index.js",

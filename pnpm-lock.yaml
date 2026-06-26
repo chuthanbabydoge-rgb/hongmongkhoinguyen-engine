@@ -10,7 +10,7 @@ importers:
 
   apps/desktop-client:
     dependencies:
-      '@universe/sdk':
+      '@hongmongkhoinguyen/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
 
@@ -22,7 +22,7 @@ importers:
 
   apps/web-client:
     dependencies:
-      '@universe/sdk':
+      '@hongmongkhoinguyen/sdk':
         specifier: workspace:*
         version: link:../../packages/sdk
 
@@ -52,7 +52,7 @@ importers:
 
   packages/sdk:
     dependencies:
-      '@universe/protocol':
+      '@hongmongkhoinguyen/protocol':
         specifier: workspace:*
         version: link:../protocol
       node-fetch:
@@ -119,12 +119,12 @@ importers:
 
   services/user-service:
     dependencies:
+      '@hongmongkhoinguyen/database':
+        specifier: workspace:*
+        version: link:../../packages/database
       '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
-      '@universe/database':
-        specifier: workspace:*
-        version: link:../../packages/database
 
   services/voice-service:
     dependencies:
@@ -134,12 +134,12 @@ importers:
 
   services/world-service:
     dependencies:
+      '@hongmongkhoinguyen/database':
+        specifier: workspace:*
+        version: link:../../packages/database
       '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
-      '@universe/database':
-        specifier: workspace:*
-        version: link:../../packages/database
 
   tools/universe-cli:
     dependencies:

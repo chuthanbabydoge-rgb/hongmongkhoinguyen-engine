@@ -1,4 +1,4 @@
-const { login, getUser, getWorld, sendAnalyticsEvent } = require('@universe/sdk');
+const { login, getUser, getWorld, sendAnalyticsEvent } = require('@hongmongkhoinguyen/sdk');
 
 const authBase = 'http://localhost:4000';
 const userBase = 'http://localhost:4001';

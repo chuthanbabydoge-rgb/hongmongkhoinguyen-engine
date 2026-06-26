@@ -1,5 +1,5 @@
 {
-  "name": "@universe/network-engine",
+  "name": "@hongmongkhoinguyen/network-engine",
   "version": "0.1.0",
   "private": true,
   "main": "src/index.js",

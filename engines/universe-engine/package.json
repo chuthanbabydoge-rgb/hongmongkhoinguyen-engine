@@ -1,5 +1,5 @@
 {
-  "name": "@universe/universe-engine",
+  "name": "@hongmongkhoinguyen/universe-engine",
   "version": "0.1.0",
   "private": true,
   "main": "src/index.js",
