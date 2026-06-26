@@ -1,0 +1,251 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      node-fetch:
+        specifier: ^2.6.11
+        version: 2.7.0
+    devDependencies:
+      turbo:
+        specifier: ^1.11.0
+        version: 1.13.4
+
+  apps/desktop-client:
+    dependencies:
+      '@universe/sdk':
+        specifier: workspace:*
+        version: link:../../packages/sdk
+
+  apps/launcher: {}
+
+  apps/mobile-client: {}
+
+  apps/vr-client: {}
+
+  apps/web-client:
+    dependencies:
+      '@universe/sdk':
+        specifier: workspace:*
+        version: link:../../packages/sdk
+
+  engines/engine-runner:
+    dependencies:
+      '@universe/game-engine':
+        specifier: workspace:*
+        version: link:../game-engine
+      '@universe/network-engine':
+        specifier: workspace:*
+        version: link:../network-engine
+      '@universe/universe-engine':
+        specifier: workspace:*
+        version: link:../universe-engine
+
+  engines/game-engine: {}
+
+  engines/network-engine: {}
+
+  engines/universe-engine: {}
+
+  packages/database: {}
+
+  packages/protocol: {}
+
+  packages/sdk:
+    dependencies:
+      '@universe/protocol':
+        specifier: workspace:*
+        version: link:../protocol
+      node-fetch:
+        specifier: ^2.6.11
+        version: 2.7.0
+
+  packages/utils: {}
+
+  services/ai-service:
+    dependencies:
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/analytics-service:
+    dependencies:
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/auth-service:
+    dependencies:
+      '@universe/database':
+        specifier: workspace:*
+        version: link:../../packages/database
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/chat-service:
+    dependencies:
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/economy-service:
+    dependencies:
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/guild-service:
+    dependencies:
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/inventory-service:
+    dependencies:
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/matchmaking-service:
+    dependencies:
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/npc-service:
+    dependencies:
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/quest-service:
+    dependencies:
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/user-service:
+    dependencies:
+      '@universe/database':
+        specifier: workspace:*
+        version: link:../../packages/database
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/voice-service:
+    dependencies:
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+  services/world-service:
+    dependencies:
+      '@universe/database':
+        specifier: workspace:*
+        version: link:../../packages/database
+      '@universe/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
+
+packages:
+
+  node-fetch@2.7.0:
+    resolution: {integrity: sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A==}
+    engines: {node: 4.x || >=6.0.0}
+    peerDependencies:
+      encoding: ^0.1.0
+    peerDependenciesMeta:
+      encoding:
+        optional: true
+
+  tr46@0.0.3:
+    resolution: {integrity: sha512-N3WMsuqV66lT30CrXNbEjx4GEwlow3v6rr4mCcv6prnfwhS01rkgyFdjPNBYd9br7LpXV1+Emh01fHnq2Gdgrw==}
+
+  turbo-darwin-64@1.13.4:
+    resolution: {integrity: sha512-A0eKd73R7CGnRinTiS7txkMElg+R5rKFp9HV7baDiEL4xTG1FIg/56Vm7A5RVgg8UNgG2qNnrfatJtb+dRmNdw==}
+    cpu: [x64]
+    os: [darwin]
+
+  turbo-darwin-arm64@1.13.4:
+    resolution: {integrity: sha512-eG769Q0NF6/Vyjsr3mKCnkG/eW6dKMBZk6dxWOdrHfrg6QgfkBUk0WUUujzdtVPiUIvsh4l46vQrNVd9EOtbyA==}
+    cpu: [arm64]
+    os: [darwin]
+
+  turbo-linux-64@1.13.4:
+    resolution: {integrity: sha512-Bq0JphDeNw3XEi+Xb/e4xoKhs1DHN7OoLVUbTIQz+gazYjigVZvtwCvgrZI7eW9Xo1eOXM2zw2u1DGLLUfmGkQ==}
+    cpu: [x64]
+    os: [linux]
+
+  turbo-linux-arm64@1.13.4:
+    resolution: {integrity: sha512-BJcXw1DDiHO/okYbaNdcWN6szjXyHWx9d460v6fCHY65G8CyqGU3y2uUTPK89o8lq/b2C8NK0yZD+Vp0f9VoIg==}
+    cpu: [arm64]
+    os: [linux]
+
+  turbo-windows-64@1.13.4:
+    resolution: {integrity: sha512-OFFhXHOFLN7A78vD/dlVuuSSVEB3s9ZBj18Tm1hk3aW1HTWTuAw0ReN6ZNlVObZUHvGy8d57OAGGxf2bT3etQw==}
+    cpu: [x64]
+    os: [win32]
+
+  turbo-windows-arm64@1.13.4:
+    resolution: {integrity: sha512-u5A+VOKHswJJmJ8o8rcilBfU5U3Y1TTAfP9wX8bFh8teYF1ghP0EhtMRLjhtp6RPa+XCxHHVA2CiC3gbh5eg5g==}
+    cpu: [arm64]
+    os: [win32]
+
+  turbo@1.13.4:
+    resolution: {integrity: sha512-1q7+9UJABuBAHrcC4Sxp5lOqYS5mvxRrwa33wpIyM18hlOCpRD/fTJNxZ0vhbMcJmz15o9kkVm743mPn7p6jpQ==}
+    hasBin: true
+
+  webidl-conversions@3.0.1:
+    resolution: {integrity: sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ==}
+
+  whatwg-url@5.0.0:
+    resolution: {integrity: sha512-saE57nupxk6v3HY35+jzBwYa0rKSy0XR8JSxZPwgLr7ys0IBzhGviA1/TUGJLmSVqs8pb9AnvICXEuOHLprYTw==}
+
+snapshots:
+
+  node-fetch@2.7.0:
+    dependencies:
+      whatwg-url: 5.0.0
+
+  tr46@0.0.3: {}
+
+  turbo-darwin-64@1.13.4:
+    optional: true
+
+  turbo-darwin-arm64@1.13.4:
+    optional: true
+
+  turbo-linux-64@1.13.4:
+    optional: true
+
+  turbo-linux-arm64@1.13.4:
+    optional: true
+
+  turbo-windows-64@1.13.4:
+    optional: true
+
+  turbo-windows-arm64@1.13.4:
+    optional: true
+
+  turbo@1.13.4:
+    optionalDependencies:
+      turbo-darwin-64: 1.13.4
+      turbo-darwin-arm64: 1.13.4
+      turbo-linux-64: 1.13.4
+      turbo-linux-arm64: 1.13.4
+      turbo-windows-64: 1.13.4
+      turbo-windows-arm64: 1.13.4
+
+  webidl-conversions@3.0.1: {}
+
+  whatwg-url@5.0.0:
+    dependencies:
+      tr46: 0.0.3
+      webidl-conversions: 3.0.1

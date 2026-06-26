@@ -1,0 +1,10 @@
+{
+  "worldId": "demo-world",
+  "name": "UNIVERSE Arena",
+  "status": "ready",
+  "players": 1,
+  "zones": [
+    { "id": "zone-1", "name": "Central Plaza", "type": "social" },
+    { "id": "zone-2", "name": "Mystic Forest", "type": "exploration" }
+  ]
+}

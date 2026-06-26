@@ -1,0 +1,33 @@
+{
+  "collections": {
+    "users": [
+      {
+        "id": "user-1",
+        "name": "Nova",
+        "role": "player",
+        "username": "demo",
+        "email": "demo@universe.local",
+        "password": "demo"
+      },
+      {
+        "id": "user-2",
+        "name": "Orion",
+        "role": "admin",
+        "username": "admin",
+        "email": "admin@universe.local",
+        "password": "admin"
+      }
+    ],
+    "worlds": [
+      {
+        "id": "world-1",
+        "name": "Demo World",
+        "description": "A starter demo world"
+      }
+    ],
+    "sessions": [],
+    "inventory": [],
+    "messages": [],
+    "analytics": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@universe/database",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "status": "node src/migrate.js status",
+    "migrate": "node src/migrate.js up 0001-initial-schema.js",
+    "migrate:all": "node src/migrate.js migrate:all",
+    "seed": "node src/migrate.js seed demo-data.js",
+    "seed:list": "node src/migrate.js seed:list",
+    "seed:all": "node src/migrate.js seed:all",
+    "backup": "node src/migrate.js backup",
+    "reset": "node src/migrate.js reset"
+  }
+}

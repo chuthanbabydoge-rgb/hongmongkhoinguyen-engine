@@ -1,0 +1,27 @@
+{
+  "collections": {
+    "users": [
+      {
+        "id": "user-1",
+        "name": "Nova",
+        "role": "player"
+      },
+      {
+        "id": "user-2",
+        "name": "Orion",
+        "role": "admin"
+      }
+    ],
+    "worlds": [
+      {
+        "id": "world-1",
+        "name": "Demo World",
+        "description": "A starter demo world"
+      }
+    ],
+    "sessions": [],
+    "inventory": [],
+    "messages": [],
+    "analytics": []
+  }
+}

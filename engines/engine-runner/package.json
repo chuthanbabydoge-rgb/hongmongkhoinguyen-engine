@@ -1,0 +1,14 @@
+{
+  "name": "@universe/engine-runner",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js"
+  },
+  "dependencies": {
+    "@universe/game-engine": "workspace:*",
+    "@universe/network-engine": "workspace:*",
+    "@universe/universe-engine": "workspace:*"
+  }
+}

@@ -1,0 +1,47 @@
+﻿version: "3.9"
+services:
+  auth-service:
+    image: node:20
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    command: corepack pnpm@9 --filter auth-service dev
+    ports:
+      - "4000:4000"
+  user-service:
+    image: node:20
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    command: corepack pnpm@9 --filter user-service dev
+    ports:
+      - "4001:4001"
+  world-service:
+    image: node:20
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    command: corepack pnpm@9 --filter world-service dev
+    ports:
+      - "4002:4002"
+
+  analytics-service:
+    image: node:20
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    command: corepack pnpm@9 --filter analytics-service dev
+    ports:
+      - "4019:4019"
+
+  web-client:
+    image: node:20
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    command: corepack pnpm@9 --filter web-client dev
+    depends_on:
+      - auth-service
+      - user-service
+      - world-service
+      - analytics-service
