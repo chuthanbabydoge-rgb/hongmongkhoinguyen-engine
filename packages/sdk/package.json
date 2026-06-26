@@ -1,0 +1,14 @@
+{
+  "name": "@universe/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test-smoke.js",
+    "test:integration": "node test-integration.js"
+  },
+  "dependencies": {
+    "@universe/protocol": "workspace:*",
+    "node-fetch": "^2.6.11"
+  }
+}
