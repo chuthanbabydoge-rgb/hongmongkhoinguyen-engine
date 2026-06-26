@@ -4,7 +4,7 @@ module.exports = {
       {
         id: 'user-1',
         username: 'demo',
-        email: 'demo@universe.local',
+        email: 'demo@hongmongkhoinguyen.local',
         password: 'demo',
         name: 'Nova',
         role: 'player'
@@ -12,7 +12,7 @@ module.exports = {
       {
         id: 'user-2',
         username: 'admin',
-        email: 'admin@universe.local',
+        email: 'admin@hongmongkhoinguyen.local',
         password: 'admin',
         name: 'Orion',
         role: 'admin'

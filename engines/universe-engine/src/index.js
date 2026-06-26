@@ -6,7 +6,7 @@ class UniverseEngine extends EventEmitter {
     this.state = {
       worldLoaded: false,
       activeSessions: 0,
-      worldName: 'UNIVERSE-Arena',
+      worldName: 'HongMongKhoiNguyen-Arena',
       tick: 0
     };
     this.sessionIds = [];
@@ -16,7 +16,7 @@ class UniverseEngine extends EventEmitter {
 
   initialize() {
     this.state.worldLoaded = true;
-    console.log('[UniverseEngine] initialized world:', this.state.worldName);
+    console.log('[HongMongKhoiNguyenEngine] initialized world:', this.state.worldName);
     this.emit('initialized', this.state);
   }
 
@@ -24,7 +24,7 @@ class UniverseEngine extends EventEmitter {
     if (!this.sessionIds.includes(sessionId)) {
       this.sessionIds.push(sessionId);
       this.state.activeSessions = this.sessionIds.length;
-      console.log(`[UniverseEngine] session registered: ${sessionId}`);
+      console.log(`[HongMongKhoiNguyenEngine] session registered: ${sessionId}`);
       this.emit('sessionRegistered', sessionId);
     }
   }
@@ -32,7 +32,7 @@ class UniverseEngine extends EventEmitter {
   queueSessionRegistration(sessionId) {
     if (!this.sessionQueue.includes(sessionId) && !this.sessionIds.includes(sessionId)) {
       this.sessionQueue.push(sessionId);
-      console.log(`[UniverseEngine] queued session registration: ${sessionId}`);
+      console.log(`[HongMongKhoiNguyenEngine] queued session registration: ${sessionId}`);
     }
   }
 

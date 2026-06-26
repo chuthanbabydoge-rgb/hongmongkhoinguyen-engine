@@ -63,13 +63,13 @@ importers:
 
   services/ai-service:
     dependencies:
-      '@universe/utils':
+      '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
 
   services/analytics-service:
     dependencies:
-      '@universe/utils':
+      '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
 
@@ -77,69 +77,69 @@ importers:
 
   services/chat-service:
     dependencies:
-      '@universe/utils':
+      '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
 
   services/economy-service:
     dependencies:
-      '@universe/utils':
+      '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
 
   services/guild-service:
     dependencies:
-      '@universe/utils':
+      '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
 
   services/inventory-service:
     dependencies:
-      '@universe/utils':
+      '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
 
   services/matchmaking-service:
     dependencies:
-      '@universe/utils':
+      '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
 
   services/npc-service:
     dependencies:
-      '@universe/utils':
+      '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
 
   services/quest-service:
     dependencies:
-      '@universe/utils':
+      '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
 
   services/user-service:
     dependencies:
+      '@hongmongkhoinguyen/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
       '@universe/database':
         specifier: workspace:*
         version: link:../../packages/database
-      '@universe/utils':
-        specifier: workspace:*
-        version: link:../../packages/utils
 
   services/voice-service:
     dependencies:
-      '@universe/utils':
+      '@hongmongkhoinguyen/utils':
         specifier: workspace:*
         version: link:../../packages/utils
 
   services/world-service:
     dependencies:
+      '@hongmongkhoinguyen/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
       '@universe/database':
         specifier: workspace:*
         version: link:../../packages/database
-      '@universe/utils':
-        specifier: workspace:*
-        version: link:../../packages/utils
 
   tools/universe-cli:
     dependencies:

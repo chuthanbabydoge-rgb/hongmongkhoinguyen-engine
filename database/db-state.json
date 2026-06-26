@@ -6,7 +6,7 @@
         "name": "Nova",
         "role": "player",
         "username": "demo",
-        "email": "demo@universe.local",
+        "email": "demo@hongmongkhoinguyen.local",
         "password": "demo"
       },
       {
@@ -14,7 +14,7 @@
         "name": "Orion",
         "role": "admin",
         "username": "admin",
-        "email": "admin@universe.local",
+        "email": "admin@hongmongkhoinguyen.local",
         "password": "admin"
       }
     ],
