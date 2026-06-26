@@ -1,0 +1,8 @@
+{
+  "name": "metaverse",
+  "description": "A HongMongKhoiNguyen social metaverse with world streaming, avatar presence, and shared experience services.",
+  "services": ["auth-service", "user-service", "social-service", "world-service"],
+  "engines": ["render-engine", "avatar-engine", "network-engine"],
+  "plugins": ["voice-plugin", "analytics-plugin", "notification-plugin"],
+  "sdk": ["web-sdk", "mobile-sdk"]
+}

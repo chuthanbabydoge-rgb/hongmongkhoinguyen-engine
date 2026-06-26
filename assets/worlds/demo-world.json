@@ -1,7 +1,7 @@
 {
   "worldId": "demo-world",
-  "title": "UNIVERSE Arena",
-  "description": "A starter demo world for the UNIVERSE platform.",
+  "title": "Hồng Mông Khởi Nguyên Arena",
+  "description": "A starter demo world for the Hồng Mông Khởi Nguyên platform.",
   "regions": [
     { "id": "region-1", "name": "Central Plaza", "theme": "city" },
     { "id": "region-2", "name": "Mystic Forest", "theme": "forest" }

@@ -1,6 +1,6 @@
 # vr-client
 
-Client VR cơ bản cho UNIVERSE.
+Client VR cơ bản cho Hồng Mông Khởi Nguyên.
 
 Chạy:
 ```bash

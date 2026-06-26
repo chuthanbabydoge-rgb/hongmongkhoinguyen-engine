@@ -1,0 +1,8 @@
+{
+  "name": "mmorpg",
+  "description": "A HongMongKhoiNguyen mmorpg architecture with core worlds, combat, and inventory services.",
+  "services": ["auth-service", "user-service", "inventory-service", "combat-service", "world-service"],
+  "engines": ["game-engine", "physics-engine", "render-engine"],
+  "plugins": ["chat-plugin", "economy-plugin", "matchmaking-plugin"],
+  "sdk": ["player-sdk", "admin-sdk"]
+}

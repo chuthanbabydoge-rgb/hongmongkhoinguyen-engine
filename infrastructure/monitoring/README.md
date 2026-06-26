@@ -1,6 +1,6 @@
 # Monitoring Infrastructure
 
-This folder contains monitoring-related configuration and guidance for the UNIVERSE project.
+This folder contains monitoring-related configuration and guidance for the Hồng Mông Khởi Nguyên project.
 
 ## Goals
 
@@ -11,7 +11,7 @@ This folder contains monitoring-related configuration and guidance for the UNIVE
 
 ## Files
 
-- `prometheus-scrape-config.yaml` - Prometheus scrape configuration for UNIVERSE services and Kubernetes components.
+- `prometheus-scrape-config.yaml` - Prometheus scrape configuration for Hồng Mông Khởi Nguyên services and Kubernetes components.
 - `alertmanager-config.yaml` - Basic Alertmanager configuration template.
 
 ## Usage
@@ -39,4 +39,4 @@ For development, point Prometheus to the service endpoints exposed by the Kubern
 - Add service instrumentation for `/metrics` in each service.
 - Add Grafana dashboards for latency, request rate, and error rate.
 - Add a GitHub workflow or deployment script for monitoring stack rollout.
-- Expand Prometheus scrape configuration when additional UNIVERSE services are deployed.
+- Expand Prometheus scrape configuration when additional Hồng Mông Khởi Nguyên services are deployed.

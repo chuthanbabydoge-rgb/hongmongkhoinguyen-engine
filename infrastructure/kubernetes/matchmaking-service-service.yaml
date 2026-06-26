@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: matchmaking-service
-  namespace: universe
+  namespace: hongmongkhoinguyen
 spec:
   selector:
     app: matchmaking-service

@@ -1,13 +1,13 @@
-﻿resource "kubernetes_namespace" "universe" {
+﻿resource "kubernetes_namespace" "hongmongkhoinguyen" {
   metadata {
-    name = "universe"
+    name = "hongmongkhoinguyen"
   }
 }
 
 resource "kubernetes_deployment" "auth_service" {
   metadata {
     name      = "auth-service"
-    namespace = kubernetes_namespace.universe.metadata[0].name
+    namespace = kubernetes_namespace.hongmongkhoinguyen.metadata[0].name
   }
 
   spec {
@@ -28,7 +28,7 @@ resource "kubernetes_deployment" "auth_service" {
 
       spec {
         container {
-          image = "universe/auth-service:latest"
+          image = "hongmongkhoinguyen/auth-service:latest"
           name  = "auth-service"
 
           port {

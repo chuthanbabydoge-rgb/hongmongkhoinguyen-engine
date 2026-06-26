@@ -1,0 +1,8 @@
+{
+  "name": "social",
+  "description": "A HongMongKhoiNguyen social template focused on community, events, and lightweight shared spaces.",
+  "services": ["auth-service", "user-service", "chat-service", "notification-service"],
+  "engines": ["avatar-engine", "network-engine", "world-engine"],
+  "plugins": ["friends-plugin", "events-plugin", "reputation-plugin"],
+  "sdk": ["client-sdk", "analytics-sdk"]
+}

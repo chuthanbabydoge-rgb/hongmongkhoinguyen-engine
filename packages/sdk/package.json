@@ -5,7 +5,8 @@
   "main": "src/index.js",
   "scripts": {
     "test": "node test-smoke.js",
-    "test:integration": "node test-integration.js"
+    "test:integration": "node test-integration.js",
+    "build": "node ../../scripts/build-package.js ."
   },
   "dependencies": {
     "@universe/protocol": "workspace:*",

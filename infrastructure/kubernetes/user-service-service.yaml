@@ -2,7 +2,7 @@
 kind: Service
 metadata:
   name: user-service
-  namespace: universe
+  namespace: hongmongkhoinguyen
 spec:
   selector:
     app: user-service

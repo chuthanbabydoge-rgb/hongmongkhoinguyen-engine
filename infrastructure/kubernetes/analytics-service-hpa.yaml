@@ -2,7 +2,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: analytics-service-hpa
-  namespace: universe
+  namespace: hongmongkhoinguyen
 spec:
   scaleTargetRef:
     apiVersion: apps/v1

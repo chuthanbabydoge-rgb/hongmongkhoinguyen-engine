@@ -2,7 +2,7 @@
 kind: Service
 metadata:
   name: auth-service
-  namespace: universe
+  namespace: hongmongkhoinguyen
 spec:
   selector:
     app: auth-service

@@ -1,4 +1,4 @@
-﻿# Terraform infrastructure for UNIVERSE
+﻿# Terraform infrastructure for Hồng Mông Khởi Nguyên
 
 Bộ cấu hình này tạo namespace Kubernetes và triển khai tài nguyên cơ bản.
 

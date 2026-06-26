@@ -1,6 +1,6 @@
 # web-client
 
-Client web demo cho UNIVERSE.
+Client web demo cho Hồng Mông Khởi Nguyên.
 
 Yêu cầu:
 - backend running: `auth-service`, `user-service`, `world-service`, `analytics-service`

@@ -2,7 +2,7 @@
 kind: Deployment
 metadata:
   name: user-service
-  namespace: universe
+  namespace: hongmongkhoinguyen
 spec:
   replicas: 1
   selector:
@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: user-service
-          image: universe/user-service:latest
+          image: hongmongkhoinguyen/user-service:latest
           ports:
             - name: http
               containerPort: 4001

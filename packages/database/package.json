@@ -11,6 +11,7 @@
     "seed:list": "node src/migrate.js seed:list",
     "seed:all": "node src/migrate.js seed:all",
     "backup": "node src/migrate.js backup",
-    "reset": "node src/migrate.js reset"
+    "reset": "node src/migrate.js reset",
+    "build": "node ../../scripts/build-package.js ."
   }
 }
