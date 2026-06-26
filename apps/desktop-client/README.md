@@ -1,10 +1,10 @@
 # desktop-client
 
-Client desktop cơ bản cho UNIVERSE.
+Client desktop cơ bản cho HongMongKhoiNguyen.
 
 Chạy trong môi trường dev:
 ```bash
-pnpm --filter @universe/desktop-client dev
+pnpm --filter @hongmongkhoinguyen/desktop-client dev
 ```
 
 Hoặc trực tiếp:

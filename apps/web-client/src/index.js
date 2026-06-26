@@ -100,7 +100,7 @@ function showFeedback(message) {
     } catch (e) {
       console.debug('Metrics after failed:', e && e.message);
     }
-    showFeedback('Web client đã sẵn sàng. Bạn có thể bắt đầu tương tác với dịch vụ UNIVERSE.');
+    showFeedback('Web client đã sẵn sàng. Bạn có thể bắt đầu tương tác với dịch vụ HongMongKhoiNguyen.');
   } catch (error) {
     console.error('Web client error:', error.message || error);
     showFeedback('Có lỗi xảy ra. Hãy kiểm tra kết nối tới backend và thử lại.');

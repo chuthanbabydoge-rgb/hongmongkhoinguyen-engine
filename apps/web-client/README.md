@@ -7,7 +7,7 @@ Yêu cầu:
 
 Chạy client:
 ```bash
-pnpm --filter @universe/web-client dev
+pnpm --filter @hongmongkhoinguyen/web-client dev
 ```
 
 Client sẽ:

@@ -36,7 +36,7 @@ async function runDesktopClient() {
       timestamp: new Date().toISOString()
     });
 
-    console.log('Desktop client connected to UNIVERSE backend.');
+    console.log('Desktop client connected to HongMongKhoiNguyen backend.');
   } catch (error) {
     console.error('Desktop client error:', error);
     await sendAnalyticsEvent(analyticsBase, {
