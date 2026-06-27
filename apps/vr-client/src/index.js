@@ -36,7 +36,7 @@ async function runVrClient() {
       timestamp: new Date().toISOString()
     });
 
-    console.log('VR client connected to UNIVERSE backend.');
+    console.log('VR client connected to HongMongKhoiNguyen backend.');
   } catch (error) {
     console.error('VR client error:', error);
     await sendAnalyticsEvent(analyticsBase, {

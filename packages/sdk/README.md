@@ -1,4 +1,4 @@
-# @universe/sdk
+# @hongmongkhoinguyen/sdk
 
 SDK chung cho client và service dùng kết nối đến các endpoint cơ bản.
 
@@ -11,7 +11,7 @@ Các hàm hiện có:
 
 Ví dụ:
 ```js
-const { login, getAnalyticsMetrics, sendAnalyticsEvent } = require('@universe/sdk');
+const { login, getAnalyticsMetrics, sendAnalyticsEvent } = require('@hongmongkhoinguyen/sdk');
 
 const authBase = 'http://localhost:4000';
 const analyticsBase = 'http://localhost:4019';

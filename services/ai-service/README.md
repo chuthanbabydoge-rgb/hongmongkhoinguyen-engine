@@ -4,5 +4,5 @@ Service AI demo cung cấp endpoint `/ask` để trả lời câu hỏi bằng m
 
 Chạy:
 ```bash
-pnpm --filter @universe/ai-service dev
+pnpm --filter @hongmongkhoinguyen/ai-service dev
 ```

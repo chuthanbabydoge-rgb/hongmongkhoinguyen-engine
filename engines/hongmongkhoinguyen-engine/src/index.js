@@ -1,6 +1,6 @@
 const EventEmitter = require('events');
 
-class UniverseEngine extends EventEmitter {
+class HongMongKhoiNguyenEngine extends EventEmitter {
   constructor() {
     super();
     this.state = {
@@ -41,14 +41,14 @@ class UniverseEngine extends EventEmitter {
     if (batch.length === 0) {
       return;
     }
-    console.log(`[UniverseEngine] processing registration batch: ${batch.length}`);
+    console.log(`[HongMongKhoiNguyenEngine] processing registration batch: ${batch.length}`);
     batch.forEach((sessionId) => this.registerSession(sessionId));
   }
 
   tick() {
     this.state.tick += 1;
     this.processSessionQueue();
-    console.log(`[UniverseEngine] tick=${this.state.tick} activeSessions=${this.state.activeSessions} queued=${this.sessionQueue.length}`);
+    console.log(`[HongMongKhoiNguyenEngine] tick=${this.state.tick} activeSessions=${this.state.activeSessions} queued=${this.sessionQueue.length}`);
     this.emit('tick', this.state);
   }
 
@@ -56,16 +56,16 @@ class UniverseEngine extends EventEmitter {
     if (!this.state.worldLoaded) {
       this.initialize();
     }
-    console.log('[UniverseEngine] started');
+    console.log('[HongMongKhoiNguyenEngine] started');
     this.emit('started', this.state);
   }
 }
 
 if (require.main === module) {
-  const engine = new UniverseEngine();
+  const engine = new HongMongKhoiNguyenEngine();
   engine.start();
   engine.registerSession('player-1');
   setInterval(() => engine.tick(), 3000);
 }
 
-module.exports = UniverseEngine;
+module.exports = HongMongKhoiNguyenEngine;

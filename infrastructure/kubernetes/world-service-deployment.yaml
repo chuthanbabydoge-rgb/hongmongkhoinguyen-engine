@@ -2,7 +2,7 @@
 kind: Deployment
 metadata:
   name: world-service
-  namespace: universe
+  namespace: hongmongkhoinguyen
 spec:
   replicas: 1
   selector:
@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: world-service
-          image: universe/world-service:latest
+          image: hongmongkhoinguyen/world-service:latest
           ports:
             - name: http
               containerPort: 4002

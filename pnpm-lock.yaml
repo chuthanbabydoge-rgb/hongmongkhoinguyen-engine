@@ -28,15 +28,15 @@ importers:
 
   engines/engine-runner:
     dependencies:
-      '@universe/game-engine':
+      '@hongmongkhoinguyen/game-engine':
         specifier: workspace:*
         version: link:../game-engine
-      '@universe/network-engine':
+      '@hongmongkhoinguyen/network-engine':
         specifier: workspace:*
         version: link:../network-engine
-      '@universe/universe-engine':
+      '@hongmongkhoinguyen/hongmongkhoinguyen-engine':
         specifier: workspace:*
-        version: link:../universe-engine
+        version: link:../hongmongkhoinguyen-engine
 
   engines/game-engine: {}
 
@@ -44,7 +44,7 @@ importers:
 
   engines/physics-engine: {}
 
-  engines/universe-engine: {}
+  engines/hongmongkhoinguyen-engine: {}
 
   packages/database: {}
 

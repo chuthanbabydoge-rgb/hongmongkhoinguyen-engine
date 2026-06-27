@@ -24,7 +24,7 @@ describe('HongMongKhoiNguyen Wizard init', () => {
   it('creates a new project with default template', async () => {
     const wizard = new HongMongKhoiNguyenWizard({ outputDir: tmpDir });
 
-    await wizard.initUniverse('demo-game');
+    await wizard.initializeProject('demo-game');
 
     const projectPath = path.join(tmpDir, 'demo-game');
     expect(fs.existsSync(projectPath)).toBe(true);
@@ -36,6 +36,6 @@ describe('HongMongKhoiNguyen Wizard init', () => {
   it('throws when template not found', async () => {
     const wizard = new HongMongKhoiNguyenWizard({ outputDir: tmpDir });
 
-    await expect(wizard.initUniverse('demo-game', 'unknown-template')).rejects.toThrow(/Template 'unknown-template' not found/);
+    await expect(wizard.initializeProject('demo-game', 'unknown-template')).rejects.toThrow(/Template 'unknown-template' not found/);
   });
 });

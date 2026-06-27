@@ -10,6 +10,6 @@
   "dependencies": {
     "@hongmongkhoinguyen/game-engine": "workspace:*",
     "@hongmongkhoinguyen/network-engine": "workspace:*",
-    "@hongmongkhoinguyen/universe-engine": "workspace:*"
+    "@hongmongkhoinguyen/hongmongkhoinguyen-engine": "workspace:*"
   }
 }

@@ -7,5 +7,5 @@ export const initCommand = new Command("init")
   .option("-t, --template <template>", "Template name to use")
   .action(async (name: string, options: { template?: string }) => {
     const wizard = new HongMongKhoiNguyenWizard();
-    await wizard.initUniverse(name, options.template);
+    await wizard.initializeProject(name, options.template);
   });

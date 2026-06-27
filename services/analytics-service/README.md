@@ -10,5 +10,5 @@ Endpoints:
 
 Chạy service:
 ```bash
-pnpm --filter @universe/analytics-service dev
+pnpm --filter @hongmongkhoinguyen/analytics-service dev
 ```

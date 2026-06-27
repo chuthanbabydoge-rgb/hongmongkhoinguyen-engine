@@ -31,7 +31,7 @@ export class HongMongKhoiNguyenWizard {
     }
   }
 
-  async initUniverse(projectName: string, templateName?: string) {
+  async initializeProject(projectName: string, templateName?: string) {
     const template = this.loadTemplateConfig(templateName ?? "mmorpg");
     const projectDir = path.join(this.outputDir, projectName);
 

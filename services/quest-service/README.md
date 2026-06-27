@@ -4,5 +4,5 @@ Service quest demo trả về danh sách nhiệm vụ.
 
 Chạy:
 ```bash
-pnpm --filter @universe/quest-service dev
+pnpm --filter @hongmongkhoinguyen/quest-service dev
 ```

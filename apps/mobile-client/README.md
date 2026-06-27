@@ -1,8 +1,8 @@
 # mobile-client
 
-Client mobile cơ bản cho UNIVERSE.
+Client mobile cơ bản cho HongMongKhoiNguyen.
 
 Chạy:
 ```bash
-pnpm --filter @universe/mobile-client dev
+pnpm --filter @hongmongkhoinguyen/mobile-client dev
 ```

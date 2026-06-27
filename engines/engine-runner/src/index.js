@@ -1,16 +1,16 @@
-const UniverseEngine = require('@hongmongkhoinguyen/universe-engine');
+const HongMongKhoiNguyenEngine = require('@hongmongkhoinguyen/hongmongkhoinguyen-engine');
 const NetworkEngine = require('@hongmongkhoinguyen/network-engine');
 const GameEngine = require('@hongmongkhoinguyen/game-engine');
 
-const universeEngine = new UniverseEngine();
+const engine = new HongMongKhoiNguyenEngine();
 const networkEngine = new NetworkEngine();
 const gameEngine = new GameEngine();
 
-universeEngine.on('started', () => {
+engine.on('started', () => {
   networkEngine.connect('player-1');
-  networkEngine.broadcast('Universe core is live.');
+  networkEngine.broadcast('HongMongKhoiNguyen core is live.');
   gameEngine.spawnEntity({ id: 'player-1', type: 'avatar' });
-  universeEngine.queueSessionRegistration('player-1');
+  engine.queueSessionRegistration('player-1');
 });
 
 networkEngine.on('message', ({ clientId, payload }) => {
@@ -18,11 +18,11 @@ networkEngine.on('message', ({ clientId, payload }) => {
   gameEngine.updateEntity('player-1', { lastAction: payload.action });
 });
 
-universeEngine.on('tick', (state) => {
-  console.log('[EngineRunner] universe tick', state.tick);
+engine.on('tick', (state) => {
+  console.log('[EngineRunner] HongMongKhoiNguyen tick', state.tick);
   gameEngine.tick();
 });
 
 console.log('Starting engine runner...');
-universeEngine.start();
-setInterval(() => universeEngine.tick(), 4000);
+engine.start();
+setInterval(() => engine.tick(), 4000);

@@ -35,7 +35,7 @@ class NetworkEngine extends EventEmitter {
 if (require.main === module) {
   const engine = new NetworkEngine();
   engine.connect('demo-client');
-  engine.broadcast('Welcome to Universe network.');
+  engine.broadcast('Welcome to HongMongKhoiNguyen network.');
   setTimeout(() => engine.receive('demo-client', { action: 'sync' }), 2000);
 }
 

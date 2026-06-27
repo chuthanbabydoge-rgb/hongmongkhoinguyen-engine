@@ -1,4 +1,4 @@
-﻿# Kubernetes manifests for UNIVERSE
+﻿# Kubernetes manifests for HongMongKhoiNguyen
 
 Tạo namespace và deploy cho các dịch vụ cơ bản.
 
@@ -32,7 +32,7 @@ Autoscaling:
 - Kiểm tra trạng thái:
 
 ```bash
-kubectl get hpa -n universe
+kubectl get hpa -n hongmongkhoinguyen
 ```
 
 Monitoring:

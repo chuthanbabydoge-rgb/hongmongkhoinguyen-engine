@@ -4,5 +4,5 @@ Service voice demo nhận dữ liệu text-to-speech và phản hồi trạng th
 
 Chạy:
 ```bash
-pnpm --filter @universe/voice-service dev
+pnpm --filter @hongmongkhoinguyen/voice-service dev
 ```

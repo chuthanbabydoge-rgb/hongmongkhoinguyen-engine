@@ -50,7 +50,7 @@ const persistedState = initializeDatabase();
 const worldState = {
   ...assetData,
   persistedState,
-  message: 'Universe world service is running.',
+  message: 'HongMongKhoiNguyen world service is running.',
   startedAt: new Date().toISOString()
 };
 

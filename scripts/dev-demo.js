@@ -111,12 +111,12 @@ const cleanupPort = async (port) => {
   let killedAny = false;
   for (const pid of pids) {
     const cmdline = getCommandLine(pid).toLowerCase();
-    const isUniverseProcess = cmdline.includes(repoRoot.toLowerCase())
-      || cmdline.includes('@universe')
+    const isHongMongKhoiNguyenProcess = cmdline.includes(repoRoot.toLowerCase())
+      || cmdline.includes('@hongmongkhoinguyen')
       || /node\s+src[\\/]index\.js/.test(cmdline)
       || cmdline.includes('node  src/index.js');
-    if (isUniverseProcess) {
-      console.log(`Cleaning up stale UNIVERSE process PID=${pid} on port ${port}`);
+    if (isHongMongKhoiNguyenProcess) {
+      console.log(`Cleaning up stale HongMongKhoiNguyen process PID=${pid} on port ${port}`);
       killPid(pid);
       killedAny = true;
     }
@@ -156,7 +156,7 @@ const ensurePortsFree = async () => {
   }
 
   if (blocked.length > 0) {
-    throw new Error(`Ports already in use: ${blocked.join(', ')}. Stop existing UNIVERSE demo processes or free these ports before running dev:demo.`);
+    throw new Error(`Ports already in use: ${blocked.join(', ')}. Stop existing HongMongKhoiNguyen demo processes or free these ports before running dev:demo.`);
   }
 };
 
@@ -197,7 +197,7 @@ const waitForHealth = (port, timeout = 20000) => new Promise((resolve, reject) =
 });
 
 const startDemo = async () => {
-  console.log('Starting UNIVERSE demo stack:');
+  console.log('Starting HongMongKhoiNguyen demo stack:');
   services.forEach((service) => console.log(`  ${service.name} (port ${service.port})`));
 
   await ensurePortsFree();

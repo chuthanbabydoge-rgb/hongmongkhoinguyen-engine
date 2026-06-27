@@ -4,7 +4,7 @@ const port = process.env.PORT || 4012;
 const metricsManager = buildMetrics();
 
 const npcState = [
-  { id: 'npc-1', name: 'Guide', role: 'helper', message: 'Welcome to the Universe.' },
+  { id: 'npc-1', name: 'Guide', role: 'helper', message: 'Welcome to HongMongKhoiNguyen.' },
   { id: 'npc-2', name: 'Trader', role: 'merchant', message: 'Need something for your journey?' }
 ];
 

@@ -24,7 +24,7 @@ function showMenu() {
   });
 
   rl.question(
-    '\nUNIVERSE Launcher:\n1) Start Desktop Client\n2) Start Web Client Demo\n3) Exit\nSelect option: ',
+    '\nHongMongKhoiNguyen Launcher:\n1) Start Desktop Client\n2) Start Web Client Demo\n3) Exit\nSelect option: ',
     (answer) => {
       rl.close();
 
@@ -33,7 +33,7 @@ function showMenu() {
       } else if (answer === '2') {
         launchScript(webClientPath);
       } else if (answer === '3') {
-        console.log('Exiting UNIVERSE Launcher.');
+        console.log('Exiting HongMongKhoiNguyen Launcher.');
         process.exit(0);
       } else {
         console.log('Invalid option, please choose 1, 2, or 3.');
@@ -43,5 +43,5 @@ function showMenu() {
   );
 }
 
-console.log('Launcher starting...');
+console.log('HongMongKhoiNguyen Launcher starting...');
 showMenu();

@@ -38,8 +38,8 @@ const rules = [
     paths: ['services/auth-service', 'services/user-service', 'services/world-service']
   },
   {
-    regex: /^- \[[ x]\] Phát triển `universe-engine`, `network-engine`, `game-engine`\./,
-    paths: ['engines/universe-engine', 'engines/network-engine', 'engines/game-engine']
+    regex: /^- \[[ x]\] Phát triển `HongMongKhoiNguyen core engine`, `network-engine`, `game-engine`\./,
+    paths: ['engines/hongmongkhoinguyen-engine', 'engines/network-engine', 'engines/game-engine']
   },
   {
     regex: /^- \[[ x]\] Xây dựng client cơ bản: `launcher`, `desktop-client`\./,

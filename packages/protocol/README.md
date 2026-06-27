@@ -1,6 +1,6 @@
-# @universe/protocol
+# @hongmongkhoinguyen/protocol
 
-Thư viện định nghĩa các endpoint và contract API chung cho UNIVERSE.
+Thư viện định nghĩa các endpoint và contract API chung cho HongMongKhoiNguyen.
 
 Exports:
 - `AUTH_LOGIN`, `USER_INFO`, `WORLD_INFO`, `ANALYTICS_EVENT`, `ANALYTICS_METRICS`
@@ -9,6 +9,6 @@ Exports:
 Usage example:
 
 ```js
-const { USER_INFO, resolvePath } = require('@universe/protocol');
+const { USER_INFO, resolvePath } = require('@hongmongkhoinguyen/protocol');
 const path = resolvePath(USER_INFO, { id: 'user-1' }); // '/users/user-1'
 ```

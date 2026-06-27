@@ -1,8 +1,8 @@
 # engine-runner
 
-Orchestrator để khởi chạy các engine cốt lõi của UNIVERSE.
+Orchestrator để khởi chạy các engine cốt lõi của HongMongKhoiNguyen.
 
 Chạy:
 ```bash
-pnpm --filter @universe/engine-runner dev
+pnpm --filter @hongmongkhoinguyen/engine-runner dev
 ```

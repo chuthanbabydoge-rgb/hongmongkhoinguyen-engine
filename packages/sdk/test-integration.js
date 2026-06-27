@@ -1,5 +1,5 @@
 const fetch = (globalThis.fetch || require('node-fetch'));
-const { AUTH_LOGIN } = require('@universe/protocol');
+const { AUTH_LOGIN } = require('@hongmongkhoinguyen/protocol');
 
 const AUTH_BASE = process.env.AUTH_BASE || 'http://localhost:4000';
 

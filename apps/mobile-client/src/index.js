@@ -38,7 +38,7 @@ async function runMobileClient() {
       timestamp: new Date().toISOString()
     });
 
-    console.log('Mobile client connected to UNIVERSE backend.');
+    console.log('Mobile client connected to HongMongKhoiNguyen backend.');
   } catch (error) {
     console.error('Mobile client error:', error);
     await sendAnalyticsEvent(analyticsBase, {

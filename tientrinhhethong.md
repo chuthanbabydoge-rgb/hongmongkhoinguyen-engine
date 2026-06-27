@@ -1,4 +1,4 @@
-﻿# Tiến trình hệ thống UNIVERSE
+﻿# Tiến trình hệ thống HongMongKhoiNguyen
 
 ## 1. Mục tiêu hệ thống
 - Cung cấp nền tảng métaverse với nhiều client và dịch vụ.
@@ -8,7 +8,7 @@
 ## 2. Kiến trúc hệ thống
 - Client: `apps/admin`, `apps/desktop-client`, `apps/launcher`, `apps/mobile-client`, `apps/vr-client`, `apps/web-client`
 - Dịch vụ backend: `services/auth-service`, `services/user-service`, `services/world-service`, `services/game-service`, `services/economy-service`, `services/chat-service`, `services/voice-service`, `services/ai-service`, `services/npc-service`, `services/physics-service`, `services/matchmaking-service`, `services/inventory-service`, `services/guild-service`, `services/notification-service`, `services/analytics-service`
-- Engine: `engines/universe-engine`, `engines/game-engine`, `engines/network-engine`, `engines/ai-engine`, `engines/avatar-engine`, `engines/physics-engine`, `engines/render-engine`, `engines/vr-engine`, `engines/world-engine`
+- Engine: `engines/hongmongkhoinguyen-engine` (HongMongKhoiNguyen core engine), `engines/game-engine`, `engines/network-engine`, `engines/ai-engine`, `engines/avatar-engine`, `engines/physics-engine`, `engines/render-engine`, `engines/vr-engine`, `engines/world-engine`
 - Thư viện chung: `packages/config`, `packages/database`, `packages/protocol`, `packages/sdk`, `packages/shared`, `packages/types`, `packages/ui`, `packages/utils`
 - Hạ tầng: `infrastructure/docker`, `infrastructure/kubernetes`, `infrastructure/monitoring`, `infrastructure/nginx`, `infrastructure/terraform`
 

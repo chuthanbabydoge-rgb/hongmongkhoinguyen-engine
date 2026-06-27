@@ -9,7 +9,7 @@ try {
   buildMetrics = require('../../../packages/utils/src').buildMetrics;
 }
 try {
-  database = require('@universe/database');
+  database = require('@hongmongkhoinguyen/database');
 } catch (error) {
   database = require('../../../packages/database/src');
 }
