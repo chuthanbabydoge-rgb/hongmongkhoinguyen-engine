@@ -52,3 +52,120 @@ pnpm --filter @hongmongkhoinguyen/web-client dev
 - `docs/worlds/`
 - `infrastructure/monitoring/`
 - `infrastructure/kubernetes/`
+
+## AI Engine SDK
+
+HongMongKhoiNguyen Engine bao gồm một AI Engine SDK đầy đủ với các hệ thống AI tiên tiến:
+
+### Các thành phần AI
+
+**Core AI:**
+- `AI`: Base class cho tất cả các thành phần AI
+- `Agent`: Đại diện cho thực thể AI với position, velocity, rotation
+- `Brain`: Quản lý logic AI (Behavior Tree, State Machine, Utility AI, GOAP)
+- `Blackboard`: Lưu trữ dữ liệu chia sẻ giữa các thành phần AI
+
+**Behavior Tree:**
+- `BehaviorTree`: Cây hành vi với các node composit, decorator, leaf
+- `BehaviorSequence`, `BehaviorSelector`, `BehaviorParallel`: Các node composit
+- `BehaviorRepeat`, `BehaviorUntilSuccess`, `BehaviorUntilFailure`: Các node decorator
+- `BehaviorAction`, `BehaviorCondition`: Các node leaf
+- `BehaviorTreeBuilder`: Fluent builder pattern để xây dựng cây hành vi
+
+**State Machine:**
+- `StateMachine`: Máy trạng thái với các state và transition
+- `State`: Đại diện cho một trạng thái
+- `Transition`: Điều kiện chuyển đổi giữa các trạng thái
+
+**Utility AI:**
+- `UtilityAI`: Hệ thống AI dựa trên utility score
+- `UtilityAction`: Hành động với các consideration
+- `UtilityConsideration`: Đánh giá utility dựa trên curve
+- `UtilityCurve`: Các loại curve (Linear, Quadratic, Exponential, Logarithmic, Sigmoid, Custom)
+
+**GOAP (Goal-Oriented Action Planning):**
+- `GOAPPlanner`: Planner để tìm chuỗi hành động đạt được goal
+- `GOAPAction`: Hành động với precondition và effect
+- `GOAPGoal`: Mục tiêu với target state
+- `GOAPWorldState`: Trạng thái thế giới dưới dạng key-value
+
+**Navigation & Pathfinding:**
+- `NavigationMesh`: Lưới điều hướng với vertices và triangles
+- `NavigationGraph`: Đồ thị điều hướng với nodes và edges
+- `NavigationAgent`: Agent điều hướng với pathfinding
+- `Pathfinder`: Base class cho pathfinding
+- `AStar`: Thuật toán A* với heuristic
+- `Dijkstra`: Thuật toán Dijkstra
+
+**Crowd Simulation:**
+- `CrowdManager`: Quản lý đám đông với separation, cohesion, alignment
+- `CrowdAgent`: Agent trong đám đông
+
+**Steering Behaviors:**
+- `SteeringBehavior`: Base class cho steering
+- `Seek`, `Flee`, `Arrival`, `Wander`: Các steering cơ bản
+- `Pursuit`, `Evade`: Steering theo đuổi/trốn chạy
+- `ObstacleAvoidance`: Tránh vật cản
+
+**Perception:**
+- `PerceptionSystem`: Hệ thống nhận thức tổng hợp
+- `VisionSensor`: Cảm biến thị giác với range và field of view
+- `HearingSensor`: Cảm biến thính giác với range
+- `MemorySensor`: Cảm biến nhớ với memory duration
+
+**AI Management:**
+- `AIManager`: Quản lý tất cả AI agents
+- `AIRegistry`: Registry cho AI components
+- `AIFactory`: Factory để tạo AI components
+- `AIScheduler`: Scheduler để update agents theo priority
+
+**AI Utilities:**
+- `AISettings`: Cấu hình AI (debug mode, log level, max agents)
+- `AIStatistics`: Thống kê AI (update times, tick counts)
+- `AIProfiler`: Profiling cho AI components
+- `AIContext`: Context cho AI execution
+- `AIValidator`: Validation cho AI configuration
+- `AILogger`: Logging cho AI với các level
+
+**CLI Commands:**
+```bash
+# AI Engine commands
+hongmongkhoinguyen ai start      # Khởi động AI engine
+hongmongkhoinguyen ai stop       # Dừng AI engine
+hongmongkhoinguyen ai list       # Liệt kê tất cả agents
+hongmongkhoinguyen ai stats      # Hiển thị thống kê
+hongmongkhoinguyen ai validate   # Validate AI configuration
+hongmongkhoinguyen ai logs       # Hiển thị logs
+hongmongkhoinguyen ai settings   # Hiển thị settings
+hongmongkhoinguyen ai set-debug  # Bật/tắt debug mode
+hongmongkhoinguyen ai set-log-level <level>  # Set log level
+```
+
+### Sử dụng AI SDK
+
+```typescript
+import { AISDK, AIType } from '@hongmongkhoinguyen/ai';
+
+// Khởi tạo AI SDK
+const sdk = AISDK.getInstance();
+sdk.initialize();
+
+// Tạo agent
+const agent = sdk.createAgent("agent-1", "Enemy", AIType.BehaviorTree);
+
+// Tạo behavior tree
+const tree = sdk.createBehaviorTree("tree-1", "Enemy Behavior");
+const builder = sdk.createBehaviorTreeBuilder();
+builder.sequence("root")
+  .action("patrol", () => console.log("Patrolling"))
+  .condition("seePlayer", () => true)
+  .action("attack", () => console.log("Attacking"));
+tree.setRoot(builder.build());
+
+// Gán behavior tree cho agent
+agent.brain.setBehaviorTree(tree);
+
+// Update AI
+sdk.update(deltaTime);
+```
+

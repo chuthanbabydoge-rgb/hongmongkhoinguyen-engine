@@ -1,12 +1,12 @@
-import { GeneratorRegistry } from "../generator/registry/GeneratorRegistry.js";
+import { GeneratorRegistry } from "../generators/registry/GeneratorRegistry.js";
 import { HongMongKhoiNguyenRegistry } from "./HongMongKhoiNguyenRegistry.js";
 
-import { EngineGenerator } from "../generator/EngineGenerator.js";
-import { ServiceGenerator } from "../generator/ServiceGenerator.js";
-import { PluginGenerator } from "../generator/PluginGenerator.js";
-import { SDKGenerator } from "../generator/SDKGenerator.js";
-import { ModuleGenerator } from "../generator/ModuleGenerator.js";
-import { ProjectGenerator } from "../generator/ProjectGenerator.js";
+import { EngineGenerator } from "../generators/EngineGenerator.js";
+import { ServiceGenerator } from "../generators/ServiceGenerator.js";
+import { PluginGenerator } from "../generators/PluginGenerator.js";
+import { SDKGenerator } from "../generators/SDKGenerator.js";
+import { ModuleGenerator } from "../generators/ModuleGenerator.js";
+import { ProjectGenerator } from "../generators/ProjectGenerator.js";
 
 export const registry = new GeneratorRegistry();
 export const hongMongKhoiNguyenRegistry = new HongMongKhoiNguyenRegistry();
